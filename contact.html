@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Contact CyberShield with questions about online safety and cybersecurity awareness.">
+<title>CyberShield | Contact</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="navbar">
+<a class="logo" href="index.html">CyberShield</a>
+<button class="menu-btn" id="menuBtn" aria-label="Open menu">☰</button>
+<nav class="nav-links" id="navLinks">
+<a href="index.html">Home</a>
+<a href="threats.html">Threats</a>
+<a href="tips.html">Safety Tips</a>
+<a href="quiz.html">Quiz</a>
+<a href="contact.html" class="active">Contact</a>
+<button id="themeBtn" class="theme-btn">🌙</button>
+</nav>
+</header>
+<main>
+<section class="page-head">
+<h1>Contact Us</h1>
+<p>Have a question about online safety? Send us a message using the form below.</p>
+</section>
+<form id="contactForm" novalidate>
+<label for="name">Full Name</label>
+<input type="text" id="name" placeholder="Enter your name">
+<p class="error" id="nameError"></p>
+<label for="email">Email Address</label>
+<input type="email" id="email" placeholder="Enter your email">
+<p class="error" id="emailError"></p>
+<label for="subject">Subject</label>
+<select id="subject">
+<option value="">Choose a subject</option>
+<option>Account Safety</option>
+<option>Phishing</option>
+<option>Privacy</option>
+<option>Other</option>
+</select>
+<p class="error" id="subjectError"></p>
+<label for="message">Message</label>
+<textarea id="message" rows="5" placeholder="Write your message"></textarea>
+<p class="error" id="messageError"></p>
+<button class="btn" type="submit">Send Message</button>
+<p class="success" id="formSuccess"></p>
+</form>
+</main>
+<footer><p>© 2026 CyberShield. Built for cybersecurity awareness.</p></footer>
+<script src="js/script.js"></script>
+</body>
+</html>
